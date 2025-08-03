@@ -1,0 +1,77 @@
+body {
+    background: #EEAECA;
+    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+.header {
+    position: fixed;
+    top:0px;
+    height: 60px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 800;
+    font-size: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 2px;
+}
+
+.main, .formData {
+    position: relative;
+    justify-items: center;
+    margin-top: 100px;
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 100vw;
+    display: flex;
+    justify-content: right;
+    gap: 5px;
+}
+input {
+    border-radius: 20px;
+    height: 45px;
+    width: 300px;
+    text-align: center;
+}
+
+button {
+    height:45px;
+    border-radius: 20px;
+    width: 150px;
+    margin-left: auto;
+    background-color: white;
+}
+button:hover {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+form {
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+}
+.form-row{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    align-items: center;
+}
+.submit-div{
+    text-align: center;
+}
+
+img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.title {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 500;
+}

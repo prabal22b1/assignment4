@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <img src="906d50acaa0a400f921c65853a49fa13-free.png" alt="" class="">
+        Nothing
+    </div>
+    
+    <div class="formData">
+        <p class="title">Thank you for contacting us, We'll get back to you shortly!!</p>
+    </div>
+    <div class="footer">
+        <p>
+            <a href="contact.html">Contact Us</a>
+        </p>
+        <p>&copy; 2025 Nothing Company. All rights reserved.</p>
+        
+    </div>
+    <script>
+        const savedData = JSON.parse(localStorage.getItem('contactFormData'));
+        if (savedData) {
+            const formDataDiv = document.querySelector('.formData');
+            formDataDiv.innerHTML += `
+            <p><strong>First Name:</strong> ${savedData.name}</p>
+            <p><strong>Last Name:</strong> ${savedData.lastname}</p>
+            <p><strong>Mobile:</strong> ${savedData.mobile}</p>
+            <p><strong>Address:</strong> ${savedData.address_line1}</p>
+            <p>${savedData.address_line2}</p>
+            <p>${savedData.address_line3}</p>
+            <p><strong>Reason:</strong> ${savedData.reason}</p>
+            `;
+        }
+    </script>
+</body>
+</html>
